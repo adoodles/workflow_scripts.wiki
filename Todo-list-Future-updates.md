@@ -1,6 +1,7 @@
 Expand common errors:
 - ___ not found (megahit, conda etc)
 -- usually caused by $PATH not correct. Add additional line of export PATH="added path:$PATH" to command.
+- ___ permission denied: unix's file permission system. Usual solution add `chmod a+rx ___`
 
 
 TODO:
