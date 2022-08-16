@@ -24,16 +24,19 @@ Quantify stage is the main stage of this workflow. As of time of writing, we hav
 `shortbred_quantify.py --markers ~{*markerFile*} --~{*quantifyInputMethod*} ${*EXTRACTEDFILE*} --results quantify/~{*resultName*}`
 
 We break down each argument provided as follows:
-*markerFile*
+**markerFile**
+
 This is the marker file that is required to run the Quantify command. 
 
-*quantifyInputMethod*
+**quantifyInputMethod**
+
 Only 2 possible values for this input: `wgs` or `genome`. `wgs` looks to be more commonly used, and it seems like `genome` is only used with amino acid readings. A detailed explanation is written [here](https://github.com/biobakery/shortbred#method-2-profile-a-set-of-orfs-from-isolate-genome-an-annotated-genome-using-shortbred-quantify-and-a-set-of-markers)
 
-*EXTRACTEDFILE*
+**EXTRACTEDFILE**
+
 `shortbred_quantify.py` only works with FASTA/FASTQ files. Meaning that any compression will cause the command to fail. `.gz`, `.tar.gz` are common compression extensions that are used with these files. This file is obtained using the *file compression extension* user input. If input sequence files are not compressed, then the user input should be `none`.
 
-*resultName*
+**resultName**
 This argument tells the command what the result file should be named as. This is usually the file name of the input samples so the results are easier to analyze. It is obtained by removing the *input file extension* that the user provides from the actual file name.
 
 ### Collect
