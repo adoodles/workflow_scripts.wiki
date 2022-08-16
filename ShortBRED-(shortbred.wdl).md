@@ -21,9 +21,10 @@ Required Inputs
 
 Quantify stage is the main stage of this workflow. As of time of writing, we have only used the precompiled markers from the ShortBRED website instead of running the Identify stage. The command that this stage uses is:
 
-`shortbred_quantify.py --markers ~{*markerFile*} --~{*quantifyInputMethod*} ${*EXTRACTEDFILE*} --results quantify/~{*resultName*}`
+<pre><code>shortbred_quantify.py --markers ~{*markerFile*} --~{*quantifyInputMethod*} ${*EXTRACTEDFILE*} --results quantify/~{*resultName*}`</code></pre>
 
 We break down each argument provided as follows:
+
 **markerFile**
 
 This is the marker file that is required to run the Quantify command. 
@@ -37,6 +38,7 @@ Only 2 possible values for this input: `wgs` or `genome`. `wgs` looks to be more
 `shortbred_quantify.py` only works with FASTA/FASTQ files. Meaning that any compression will cause the command to fail. `.gz`, `.tar.gz` are common compression extensions that are used with these files. This file is obtained using the *file compression extension* user input. If input sequence files are not compressed, then the user input should be `none`.
 
 **resultName**
+
 This argument tells the command what the result file should be named as. This is usually the file name of the input samples so the results are easier to analyze. It is obtained by removing the *input file extension* that the user provides from the actual file name.
 
 ### Collect
