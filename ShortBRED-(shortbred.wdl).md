@@ -20,7 +20,7 @@ Required Inputs
 - Sequence input extension (e.g. `.fasta.gz`)
 
 Quantify stage is the main stage of this workflow. As of time of writing, we have only used the precompiled markers from the ShortBRED website instead of running the Identify stage. The command that this stage uses is:
-```
+```md
 shortbred_quantify.py --markers ~{*markerFile*} --~{*quantifyInputMethod*} ${*EXTRACTEDFILE*} --results quantify/~{*resultName*}
 ```
 We break down each argument provided as follows:
