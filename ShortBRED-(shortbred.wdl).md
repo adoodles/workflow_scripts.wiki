@@ -4,7 +4,7 @@
 _Taken from [ShortBRED website](https://huttenhower.sph.harvard.edu/shortbred/)_
 
 ---
-## Stages
+# Stages
 
 ## <u>Identify</u>
 
