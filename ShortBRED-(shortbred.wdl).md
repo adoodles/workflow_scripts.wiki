@@ -6,11 +6,11 @@ _Taken from [ShortBRED website](https://huttenhower.sph.harvard.edu/shortbred/)_
 ---
 ## Stages
 
-### <u>Identify</u>
+## <u>Identify</u>
 
 ~~skipped~~
 
-### <u>Quantify</u>
+## <u>Quantify</u>
 
 Required Inputs
 - Marker file (generated from Identify stage or precompiled)
@@ -41,7 +41,7 @@ Only 2 possible values for this input: `wgs` or `genome`. `wgs` looks to be more
 
 This argument tells the command what the result file should be named as. This is usually the file name of the input samples so the results are easier to analyze. It is obtained by removing the *sequence input extension* that the user provides from the actual file name.
 
-### <u>Collect</u>
+## <u>Collect</u>
 
 Required Inputs:
 - None
