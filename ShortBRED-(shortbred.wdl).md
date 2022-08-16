@@ -21,7 +21,7 @@ Required Inputs
 
 Quantify stage is the main stage of this workflow. As of time of writing, we have only used the precompiled markers from the ShortBRED website instead of running the Identify stage. The command that this stage uses is:
 
-<pre><code>shortbred_quantify.py --markers ~{*markerFile*} --~{*quantifyInputMethod*} ${*EXTRACTEDFILE*} --results quantify/~{*resultName*}`</code></pre>
+<pre><code>shortbred_quantify.py --markers ~{<br>markerFile</br>} --~{<br>quantifyInputMethod</br>} ${<br>EXTRACTEDFILE</br>} --results quantify/~{<br>resultName</br>}`</code></pre>
 
 We break down each argument provided as follows:
 
