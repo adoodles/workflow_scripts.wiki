@@ -24,7 +24,7 @@ QC stage uses [Kneaddata](https://huttenhower.sph.harvard.edu/kneaddata/) to per
 
 Required inputs:
 
-    none from user side
+  none from user side
 
 TaxonomicProfile uses [MetaPhlAn](https://huttenhower.sph.harvard.edu/metaphlan/):
 
@@ -71,7 +71,6 @@ _More information can be seen [here](https://github.com/biobakery/humann#humann_
 
 Essentially, each stage will be given its own mapping file (e.g. RegroupECs stage will have a `map_level4ec_uniref90.txt` file) that allows the script to properly produce a mapped table.
 
-Regroup stages 
 ## JoinTable stages
 
 Included stages:
@@ -79,5 +78,10 @@ Included stages:
 - JoinKOs
 - JoinRXNs
 - JoinPathways
+- JoinGeneFamilies
 
 The mentioned JoinTable stages will run the `human_join_table` command, which merges multiple output files of given samples into a single table. 
+
+## Collect
+
+Collect stage gathers all required outputs and writes them to the data table in Terra.
