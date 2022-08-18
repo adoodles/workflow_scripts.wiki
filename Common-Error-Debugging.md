@@ -8,11 +8,11 @@ Very common error message from Terra's side. Their own troubleshooting documenta
 
 ### Out of memory
 
-Often characterised with a "out of memory" message. There are cases where the log file abruptly ends which suggests a out of memory error as well.
+Often characterised with a "out of memory" message. There are cases where the log file abruptly ends which suggests an out of memory error as well.
 
 ### Wrong command given
 
-An invalid command given which causes a non 0 exit status will give this error as well.
+An invalid command given which causes a non 0 exit status will give this error as well. The log file or console output will usually show an error message followed by the delocalization message.
 
 ## PAPI error code 14
 
