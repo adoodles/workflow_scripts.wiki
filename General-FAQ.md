@@ -17,7 +17,7 @@ The command dictates: "All files that has the .fastq extension in the folder `pa
 # Generate list file for workflow inputs
 
 Most workflows expect a file listing all the input files like this:
-<img width="668" alt="Screenshot 2022-08-18 at 6 01 31 PM" src="https://user-images.githubusercontent.com/85982111/185368789-a56b4f7b-7e23-41fa-8787-fddb1d87c585.png">
+<img width="674" alt="Screenshot 2022-08-18 at 6 04 16 PM" src="https://user-images.githubusercontent.com/85982111/185369360-fe0fbca6-839c-4e1c-b468-82cf7c118743.png">
 
 And to generate such a file a user guide is provided by Terra [here](https://support.terra.bio/hc/en-us/articles/360033353952-Creating-a-list-file-of-reads-for-input-to-a-workflow).
 
