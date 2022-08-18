@@ -4,7 +4,7 @@ Uploading sequencing files (large in both individual file size and file number) 
 
 ## gsutil
 
-Large sample files can be uploaded easily using the `gsutil` commands. However this is requires installation. The official guide to installation can be accessed [here](https://cloud.google.com/storage/docs/gsutil_install).
+Large sample files can be uploaded easily using the `gsutil` commands. However this is requires installation. It is recommended to install the entire Google Cloud CLI package. The official guide to installation can be accessed [here](https://cloud.google.com/storage/docs/gsutil_install).
 
 Assuming all sample .fastq files are in the same folder (`src_folder`) and it is to be uploaded into the Google Storage folder with the link `gs://dst_folder/`. The command for uploading them would be:
 ```
