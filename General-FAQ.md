@@ -2,8 +2,7 @@
 
 Uploading sequencing files (large in both individual file size and file number) is usually not recommended to be done manually using the upload button on the website.
 
-gsutil
----
+## gsutil
 
 Large sample files can be uploaded easily using the `gsutil` commands. However this is requires installation. The official guide to installation can be accessed [here](https://cloud.google.com/storage/docs/gsutil_install).
 
