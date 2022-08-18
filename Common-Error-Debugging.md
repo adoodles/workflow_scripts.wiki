@@ -14,3 +14,9 @@ Often characterised with a "out of memory" message. There are cases where the lo
 
 An invalid command given which causes a non 0 exit status will give this error as well.
 
+## PAPI error code 14
+
+Semi-common error message given by Terra. As of time of writing, error code 14 will only trigger when there is trouble setting up the docker image to run command. This mostly happens when Dockerhub's server does not respond to Terra's download requests. 
+
+Mostly a temporary error. A rerun should solve this problem. As a failsafe the .wdl script should have a `maxRetries` property set up to deal with this problem.
+
