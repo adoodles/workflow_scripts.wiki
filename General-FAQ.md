@@ -8,7 +8,7 @@ Large sample files can be uploaded easily using the `gsutil` commands. However t
 
 Assuming all sample .fastq files are in the same folder (`src_folder`) and it is to be uploaded into the Google Storage folder with the link `gs://dst_folder/`. The command for uploading them would be:
 ```
-gsutil cp -m path/to/src_folder/*.fastq gs://dst_folder/
+gsutil -m cp path/to/src_folder/*.fastq gs://dst_folder/
 ```
 The command dictates: "All files that has the .fastq extension in the folder `path/to/src_folder` will be copied to the Google Storage directory located at `gs://dst_folder/`". More options and configurations can be found on Google's own [documentation page](https://cloud.google.com/storage/docs/gsutil/commands/cp).
 
